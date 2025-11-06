@@ -1,0 +1,101 @@
+/* Styling for form elements */
+form {
+    background-color: #f8f9fa;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #495057;
+}
+
+form input[type="date"],
+form input[type="time"],
+form input[type="number"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    background-color: #fff;
+    color: #495057;
+}
+
+form button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+
+/* Styling for appointment slots */
+h2 {
+    margin-top: 40px;
+    font-size: 24px;
+    color: #007bff;
+}
+
+.slot {
+    background-color: #e9ecef;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.slot-info {
+    font-size: 16px;
+    color: #495057;
+}
+
+.slot-actions button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.slot-actions button:hover {
+    background-color: #218838;
+}
+
+.slot-actions .cancel-btn {
+    background-color: #dc3545;
+}
+
+.slot-actions .cancel-btn:hover {
+    background-color: #c82333;
+}
+
+.slot-actions .complete-btn {
+    background-color: #ffc107;
+}
+
+.slot-actions .complete-btn:hover {
+    background-color: #e0a800;
+}
+
+.no-slots {
+    font-size: 18px;
+    color: #6c757d;
+    text-align: center;
+}

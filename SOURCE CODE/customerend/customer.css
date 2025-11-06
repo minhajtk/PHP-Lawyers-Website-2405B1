@@ -1,0 +1,49 @@
+h1 {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 3rem;
+}
+
+#lab {
+   text-align: center;
+   margin-left: 31rem;
+   margin-top: -10rem;
+}
+
+#int {
+   
+    margin-top: 2rem;
+    border-style: solid;
+    border-radius: 1rem;
+    border-color: black;
+    border-width: 0.1rem;
+
+}
+
+#labo {
+    text-align: center;
+    margin-left: 31.5rem;
+    margin-top: -10rem;
+}
+
+#into {
+   
+    margin-top: 2rem;
+    border-style: solid;
+    border-radius: 1rem;
+    border-color: black;
+    border-width: 0.1rem;
+    margin-left: 1.6rem;
+}
+
+#but {
+    margin-left: 38.3rem;
+    background-color: rgb(64, 186, 202);
+    border-radius: 0.3rem;
+    border-color: black;
+    border-width: 0.2rem;
+    margin-bottom: 3rem;
+}
+
+
+

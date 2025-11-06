@@ -1,0 +1,16 @@
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.preview-img {
+    max-width: 200px;
+    margin-top: 10px;
+}
+
+.btn-primary {
+    margin-top: 1rem;
+}
+
+.alert {
+    display: none; /* Initially hide the alert */
+}
